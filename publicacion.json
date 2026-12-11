@@ -8,6 +8,7 @@
     "edicion-06-2026-11-20",
     "edicion-07-2026-11-27",
     "edicion-08-2026-12-04",
+    "edicion-09-2026-12-11",
     "piloto-02-2026-10-29"
   ],
   "archivos": [
@@ -49,6 +50,9 @@
     "ediciones/edicion-08-2026-12-04/salida/pulso3d_edicion08_correo.html",
     "ediciones/edicion-08-2026-12-04/salida/pulso3d_edicion08_expediente.pdf",
     "ediciones/edicion-08-2026-12-04/salida/pulso3d_edicion08_v2.html",
+    "ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_correo.html",
+    "ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_expediente.pdf",
+    "ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_v2.html",
     "ediciones/piloto-02-2026-10-29/salida/pulso3d_piloto02_correo.html",
     "ediciones/piloto-02-2026-10-29/salida/pulso3d_piloto02_expediente.pdf",
     "ediciones/piloto-02-2026-10-29/salida/pulso3d_piloto02_v2.html",

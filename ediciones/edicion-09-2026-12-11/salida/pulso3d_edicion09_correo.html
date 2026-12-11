@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="es" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>Pulso 3D · Edición 09 · Boletín semanal</title>
+  <meta name="master-sha256" content="483ad404cb2b2ceca26b24fa5b4709d2a379c027a4836cda1cd80b65ade6c0e9">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,400&family=Exo+2:wght@800&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    body, table, td, p, a, li { -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%; }
+    table, td { mso-table-lspace: 0pt; mso-table-rspace: 0pt; }
+    body { margin: 0; padding: 0; background-color: #F6F5F1; color: #202725; font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    a { color: #16624E; text-decoration: underline; }
+    p { margin: 0 0 14px 0; line-height: 1.62; font-size: 16px; color: #202725; }
+    h1, h2, h3 { font-family: 'Chakra Petch', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .brand-title { font-family: 'Exo 2', 'Chakra Petch', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important; }
+    .font-heading { font-family: 'Chakra Petch', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important; }
+    .font-mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace !important; }
+    @media only screen and (max-width: 620px) {
+      .wrapper { width: 100% !important; padding: 12px !important; }
+      .card-pad { padding: 20px 18px !important; }
+      .h2-hero { font-size: 24px !important; }
+      .h2-story { font-size: 20px !important; }
+    }
+  </style>
+</head>
+<body style="margin:0;padding:0;background-color:#F6F5F1;color:#202725;font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+  <!-- Preheader oculto para vista previa en bandeja de entrada -->
+  <div style="display:none;max-height:0;overflow:hidden;mso-hide:all;">
+    Parches urgentes en PrusaSlicer, Cura y OctoPrint, quiebra de Markforged Sweden y fatiga rápida en España — 4–10 de diciembre de 2026 (8 historias seleccionadas).
+  </div>
+
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#F6F5F1;">
+    <tr>
+      <td align="center" class="wrapper" style="padding:28px 16px 40px 16px;">
+        <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;background-color:#FFFFFF;border:1px solid #DEDAD0;border-radius:10px;overflow:hidden;">
+
+          <!-- BARRA SUPERIOR DE ENLACES WEB -->
+          <tr>
+            <td style="background-color:#FAF9F5;padding:9px 28px;border-bottom:1px solid #DEDAD0;font-size:12px;color:#5A6561;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td>
+                    <a href="https://v-datos.github.io/pulso3d/ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_v2.html" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;text-decoration:none;">Ver versión web →</a>
+                    <span style="margin:0 6px;color:#C2C9C5;">·</span>
+                    <a href="https://v-datos.github.io/pulso3d/ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_expediente.pdf" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;text-decoration:none;">Descargar PDF</a>
+                  </td>
+                  <td align="right">
+                    <a href="https://v-datos.github.io/pulso3d/docs/pulso3d_guia_lectura.html" target="_blank" rel="noopener noreferrer" style="color:#5A6561;text-decoration:underline;">Guía de lectura</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CABECERA / MASTHEAD -->
+          <tr>
+            <td style="background-color:#16624E;padding:22px 28px;border-bottom:3px solid #0F4738;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td>
+                    <div style="font-family:'Exo 2','Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:24px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#FFFFFF;line-height:1.15;">
+                      PULSO 3D <span style="font-weight:500;font-size:15px;opacity:0.9;letter-spacing:0.04em;">· Boletín semanal</span>
+                    </div>
+                    <div style="font-size:13px;color:#D8ECE5;margin-top:5px;line-height:1.4;">
+                      Lo que cambia en impresión 3D y cómo llevarlo al taller · 4–10 de diciembre de 2026
+                    </div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CONTENIDO PRINCIPAL -->
+          <tr>
+            <td class="card-pad" style="padding:28px 28px 16px 28px;">
+
+              <!-- HERO / APERTURA -->
+              <div style="font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:#16624E;margin-bottom:6px;">
+                Pulso 3D · Edición 09
+              </div>
+              <h1 class="h2-hero" style="margin:0 0 16px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:28px;line-height:1.22;font-weight:700;color:#202725;">
+                Parches urgentes en PrusaSlicer, Cura y OctoPrint, quiebra de Markforged Sweden y fatiga rápida en España
+              </h1>
+
+              
+              <div style="background-color:#F6F5F1;border-left:3px solid #16624E;padding:12px 14px;border-radius:0 6px 6px 0;margin-bottom:16px;font-size:14px;color:#4B5552;">
+                <p><strong>Edición del 4 al 10 de diciembre de 2026.</strong> Ocho historias sobre seguridad en laminadores y OctoPrint, TPU espumable, PEEK con micrografito, la ex Digital Metal, resina BMF y ciencia abierta en España y Colombia.</p>
+              </div>
+              
+              <div style="font-size:16px;line-height:1.62;color:#202725;">
+                <p>En taller diario manda cerrar fallos reales en <code>.3mf</code> y red antes de escalar materiales.</p>
+              </div>
+              
+              
+
+              <!-- EN UN VISTAZO -->
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:20px 0 24px 0;background-color:#FAF9F5;border:1px solid #DEDAD0;border-radius:8px;">
+                <tr>
+                  <td style="padding:16px 18px;">
+                    <div style="font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:#16624E;margin-bottom:10px;">
+                      En un vistazo
+                    </div>
+                    
+                    <div style="padding:8px 0;border-bottom:1px solid #E8E5DC;font-size:14.5px;line-height:1.52;color:#202725;">
+                      <strong style="color:#16624E;text-transform:uppercase;font-size:12px;letter-spacing:0.04em;">Software y taller:</strong> 
+                      <span>PrusaSlicer <code>2.9.8</code> y Cura <code>5.14.1</code> parchean fallos en <code>.3mf</code>; OctoPrint <code>2.0.3</code> cierra inyección de G-code y RCE.<a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" title="[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[1]</a><a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" title="[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[2]</a><a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></span>
+                    </div>
+                    
+                    <div style="padding:8px 0;border-bottom:1px solid #E8E5DC;font-size:14.5px;line-height:1.52;color:#202725;">
+                      <strong style="color:#16624E;text-transform:uppercase;font-size:12px;letter-spacing:0.04em;">Investigación:</strong> 
+                      <span><em>Progress in Additive Manufacturing</em> mapea TPU espumable (<code>21 A</code> a <code>70 A</code>) y el límite del PEEK con micrografito.<a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a><a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></span>
+                    </div>
+                    
+                    <div style="padding:8px 0;border-bottom:1px solid #E8E5DC;font-size:14.5px;line-height:1.52;color:#202725;">
+                      <strong style="color:#16624E;text-transform:uppercase;font-size:12px;letter-spacing:0.04em;">Industria:</strong> 
+                      <span>Nano Dimension confirma la quiebra de Markforged Sweden AB; BMF lanza la resina <code>HT300</code> sobre <code>300 °C</code>.<a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a><a href="https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/" target="_blank" rel="noopener noreferrer" title="[7] TCT Magazine · Boston Micro Fabrication (BMF) lanza la resina HT300 de alta temperatura para microimpresión" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[7]</a><a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></span>
+                    </div>
+                    
+                    <div style="padding:8px 0;font-size:14.5px;line-height:1.52;color:#202725;">
+                      <strong style="color:#16624E;text-transform:uppercase;font-size:12px;letter-spacing:0.04em;">España y Latinoamérica:</strong> 
+                      <span>EURECAT y la UPC validan fatiga rápida (<code>6 %</code>); Antioquia y Pamplona comparan rodetes en PLA y fique.<a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a><a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></span>
+                    </div>
+                    
+                  </td>
+                </tr>
+              </table>
+              
+
+              <!-- ÍNDICE DE HISTORIAS -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 24px 0;background-color:#F6F5F1;border:1px solid #DEDAD0;border-radius:8px;">
+                <tr>
+                  <td style="padding:14px 18px;">
+                    <div style="font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:#5A6561;margin-bottom:8px;">
+                      En este número (8 historias)
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#7048A8;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">1</span>
+                      <a href="#historia-1" style="color:#202725;font-weight:600;text-decoration:none;">PrusaSlicer 2.9.8 y UltiMaker Cura 5.14.1: parches críticos en 3MF</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · Software</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#0E7280;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">2</span>
+                      <a href="#historia-2" style="color:#202725;font-weight:600;text-decoration:none;">OctoPrint 2.0.3: cierra inyección de G-code y RCE</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · Operación de talleres</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#3B5BA9;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">3</span>
+                      <a href="#historia-3" style="color:#202725;font-weight:600;text-decoration:none;">Progress in Additive Manufacturing: TPU espumable de 21 A a 70 A</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · Investigación</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#3B5BA9;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">4</span>
+                      <a href="#historia-4" style="color:#202725;font-weight:600;text-decoration:none;">Progress in Additive Manufacturing: límite del PEEK con micrografito</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · Investigación</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#A84E25;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">5</span>
+                      <a href="#historia-5" style="color:#202725;font-weight:600;text-decoration:none;">Quiebra de Markforged Sweden AB: Nano Dimension deja el binder jetting</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · Industria</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#A84E25;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">6</span>
+                      <a href="#historia-6" style="color:#202725;font-weight:600;text-decoration:none;">BMF HT300: resina de microprecisión sobre 300 °C</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · Industria</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#9C3468;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">7</span>
+                      <a href="#historia-7" style="color:#202725;font-weight:600;text-decoration:none;">EURECAT y UPC (España): fatiga rápida con 6 % de margen</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · España y Latinoamérica</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;font-size:14px;line-height:1.45;">
+                      <span style="display:inline-block;min-width:20px;height:20px;line-height:20px;text-align:center;border-radius:50%;background-color:#9C3468;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">8</span>
+                      <a href="#historia-8" style="color:#202725;font-weight:600;text-decoration:none;">U. de Antioquia y U. de Pamplona (Colombia): rodetes en PLA frente a fique</a>
+                      <span style="color:#5A6561;font-size:12.5px;"> · España y Latinoamérica</span>
+                    </div>
+                    
+                  </td>
+                </tr>
+              </table>
+
+              <!-- HISTORIAS -->
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-1" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#7048A8;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">1</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#7048A8;">Software</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      1. PrusaSlicer 2.9.8 y UltiMaker Cura 5.14.1: parches críticos en 3MF
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      10 de diciembre · Software · Disponible.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #7048A8;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">≤ 5.14.0</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">todas las versiones de UltiMaker Cura afectadas por la ejecución de código al abrir proyectos .3mf <a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" title="[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[2]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #7048A8;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">macOS 27</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">sistema operativo donde PrusaSlicer 2.9.8 evita el cierre de cuadros nativos en idiomas con coma decimal <a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" title="[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[1]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #7048A8;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">NVIDIA 621.14+</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">versión mínima del controlador NVIDIA con la que desaparecían trayectorias en la vista previa de G-code <a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" title="[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[1]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Dos laminadores lanzaron parches urgentes. El 8 de diciembre, UltiMaker Cura <code>5.14.1</code> corrigió un fallo en proyectos <code>.3mf</code> no confiables que permitía ejecutar código hasta <strong>5.14.0</strong> inclusive, y dejó desactivar el verificador de soportes.<a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" title="[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[2]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>El 10 de diciembre, PrusaSlicer <code>2.9.8</code> cerró fallos de rutas en <code>.3mf</code>, configuraciones y G-codes, endureció la carga de repositorios <code>ZIP</code> locales y bloqueó en Windows rutas de red automáticas. Sorteó bloqueos en <strong>macOS 27</strong> con coma decimal (alemán, francés, checo, polaco…), recuperó vistas previas en NVIDIA <strong>621.14</strong>+ (<code>RTX Ada</code>/<code>RTX PRO Blackwell</code>) y añadió geometría secuencial para <code>Core One L INDX</code>.<a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" title="[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[1]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> ningún aviso publica CVE ni detalles; abrir <code>.3mf</code> ajenos sigue pidiendo cautela.<a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" title="[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[1]</a><a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" title="[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[2]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #16624E;background-color:#EAF3F0;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué puedes hacer:</strong> actualizar hoy a <code>2.9.8</code> y <code>5.14.1</code> antes de abrir proyectos <code>.3mf</code> comunitarios.<a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" title="[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[1]</a><a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" title="[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[2]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuentes:</strong>
+                      
+                      <a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)</a> · 
+                      
+                      <a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-2" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#0E7280;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">2</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#0E7280;">Operación de talleres</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      2. OctoPrint 2.0.3: cierra inyección de G-code y RCE
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      8 de diciembre · Operación de talleres · Disponible.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #0E7280;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">≤ 2.0.2</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">última versión de OctoPrint afectada por la inyección de G-code por serie y la RCE en eventos <a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #0E7280;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">4,8 (moderada)</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">severidad moderada asignada a la inyección de G-code mediante salto de línea en el nombre de archivo (GHSA-5rrm-jgq6-q357) <a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #0E7280;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">7,5 (alta)</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">severidad alta asignada a la ejecución remota de código en manejadores de eventos entrecomillados (GHSA-mjp6-rj4p-85g7) <a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #0E7280;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">1,0 (baja)</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">severidad baja asignada al vector XSS corregido en el listado y borrado de archivos (#5508) <a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>OctoPrint <code>2.0.3</code> cierra dos fallos hasta <strong>2.0.2</strong> inclusive. El primero (severidad <strong>4,8</strong>, <code>GHSA-5rrm-jgq6-q357</code>) permitía con <code>FILE_UPLOAD</code> inyectar G-code por serie mediante saltos de línea en el nombre del archivo, sin <code>CONTROL</code>.<a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>El segundo (severidad <strong>7,5</strong>, <code>GHSA-mjp6-rj4p-85g7</code>) permitía RCE en eventos entrecomillados con <code>shell</code>. Corrige un XSS (<strong>1,0</strong>, <code>#5508</code>), <code>M218</code>/<code>T</code> y suma avisos de <code>shell</code> en <em>Event Manager</em> y <em>Healthcheck</em>.<a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> ambos exigen cuenta autenticada y la RCE solo impacta eventos con <code>shell</code> que usen nombres de archivo.<a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #16624E;background-color:#EAF3F0;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué puedes hacer:</strong> actualizar a <code>2.0.3</code>, correr <em>Healthcheck</em> y retirar <code>shell=True</code> innecesarios.<a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" title="[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[3]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuente:</strong>
+                      
+                      <a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-3" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#3B5BA9;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">3</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#3B5BA9;">Investigación</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      3. Progress in Additive Manufacturing: TPU espumable de 21 A a 70 A
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      7 de diciembre · Investigación · Prototipo de laboratorio.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">210–260 °C</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">rango de temperaturas de extrusión evaluado junto a velocidades de 10–50 mm/s y flujos del 50–100 % <a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">240–245 °C</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">ventana térmica en la que se registró el espumado máximo del filamento TPU <a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">21 A–70 A</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">rango de dureza Shore alcanzado en las espumas impresas ajustando temperatura y relleno <a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Newcastle y Glasgow Caledonian publican en <em>Progress in Additive Manufacturing</em> ensayos de compresión en TPU espumable entre <strong>210 y 260 °C</strong> (<code>10–50 mm/s</code>, flujo <code>50–100 %</code>, densidad <code>10–60 %</code>) con giroide, panal 3D y <em>crosshatch</em>.<a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Temperatura y densidad gobernaron la respuesta, con espumado máximo entre <strong>240 °C y 245 °C</strong> y dureza de <strong>21 A a 70 A</strong>. <em>Crosshatch</em> dio mayor dureza pero menor resistencia a compresión que giroide y panal 3D; la impresión horizontal superó a la vertical en ambas métricas.<a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> probado a compresión uniaxial con un único filamento; faltan fatiga cíclica y desgarro.<a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #16624E;background-color:#EAF3F0;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué puedes hacer:</strong> en acolchados de TPU espumable, probar cerca de <code>240–245 °C</code> con giroide o panal 3D en horizontal.<a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" title="[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[4]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuente:</strong>
+                      
+                      <a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-4" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#3B5BA9;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">4</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#3B5BA9;">Investigación</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      4. Progress in Additive Manufacturing: límite del PEEK con micrografito
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      8 de diciembre · Investigación · Prototipo de laboratorio.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">≤ 20 wt%</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">carga máxima de micrografito con la que se obtuvo filamento de 1,75 mm imprimible <a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">25 wt% (16,3 vol%)</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">umbral donde aparecen aglomerados de hasta 55 μm y el filamento deja de bobinarse <a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">88,1→49,6 MPa</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">descenso de la resistencia media a tracción entre 0 y 20 % en peso (−2,0 MPa por punto porcentual, R² = 0,81) <a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #3B5BA9;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">37,2 %→9,0 %</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">caída del alargamiento a rotura registrada ya con solo un 5 % en peso de micrografito <a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Furtwangen y Friburgo caracterizan en <em>Progress in Additive Manufacturing</em> filamento <code>1,75 mm</code> de PEEK (<code>KetaSpire KT-880 NT</code>) con <code>0–30 %</code> de micrografito (<code>d90 ≈ 5 μm</code>) bajo ISO 527.<a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Fue imprimible hasta <strong>20 % en peso</strong>; al <strong>25 % en peso</strong> (<code>16,3 %</code> vol.) los clústeres llegaron hasta ~<code>55 μm</code> y dejó de bobinarse. La tracción (<code>n = 3</code>) cayó de <strong>88,1 ± 0,7 a 49,6 ± 7,1 MPa</strong> (<code>−2,0 MPa</code> por punto, <code>R² = 0,81</code>), y el alargamiento bajó de <strong>37,2 ± 1,4 % a 9,0 ± 0,4 %</strong> ya al <code>5 %</code>.<a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> muestra reducida (<code>n = 3</code>) en un único grado de PEEK, con baja transferencia interfacial; la fragilidad temprana limita cargas de impacto.<a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #1E4E8C;background-color:#EEF3FA;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué vigilar:</strong> PEEK compuesto con interfase tratada que conserve tenacidad.<a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" title="[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[5]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuente:</strong>
+                      
+                      <a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-5" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#A84E25;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">5</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#A84E25;">Industria</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      5. Quiebra de Markforged Sweden AB: Nano Dimension deja el binder jetting
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      10 de diciembre · Industria · Anuncio.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">≥ 1 millón de piezas</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">producción acumulada atribuida a la tecnología sueca Digital Metal antes de su liquidación <a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">18,6 M USD</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">ingresos globales del tercer trimestre declarados por Markforged al defender la continuidad de su negocio FFF <a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Según publicó <em>TCT Magazine</em> el 10 de diciembre con confirmación de Nano Dimension, Markforged Sweden AB (antigua Digital Metal, comprada en 2022) quebró el 24 de noviembre en Helsingborg. La unidad, ligada a al menos <strong>un millón de piezas</strong>, quedó fuera de la venta fallida a Stratasys.<a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Moshe Rozenbaum (CEO de Nano Dimension) justificó el cierre por capital y plazos comerciales del <em>binder jetting</em> metálico. Jon Bond (Markforged FFF) defendió la línea FFF y citó <strong>18,6 millones de dólares</strong> de ingresos globales de Markforged en el tercer trimestre.<a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> no se detalla la continuidad de servicio, repuestos ni polvos para equipos Digital Metal instalados.<a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #1E4E8C;background-color:#EEF3FA;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué vigilar:</strong> soporte en <em>binder jetting</em> metálico tras la quiebra de Markforged Sweden AB.<a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" title="[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[6]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuente:</strong>
+                      
+                      <a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-6" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#A84E25;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">6</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#A84E25;">Industria</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      6. BMF HT300: resina de microprecisión sobre 300 °C
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      10 de diciembre · Industria · Disponible.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">&gt;300 °C @ 0,45 MPa</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">temperatura de deflexión térmica (ISO 75 a 0,45 MPa) declarada para la resina HT300 <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">4.970 MPa</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">módulo elástico a tracción declarado bajo ASTM D638 <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">69 MPa</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">resistencia a tracción declarada bajo ASTM D638 tras curado UV y térmico <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">3,3 %</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">elongación a rotura declarada bajo ASTM D638 <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #A84E25;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">95 Shore D</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">dureza superficial declarada bajo ASTM D2240 <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Boston Micro Fabrication (BMF) lanza el fotopolímero <code>HT300</code> para sus <code>microArch S140</code>, <code>S240</code>, <code>S350</code>, <code>D1025</code> y serie <code>S150</code>, dirigido a conectores, zócalos y utillajes de reflujo de soldadura.<a href="https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/" target="_blank" rel="noopener noreferrer" title="[7] TCT Magazine · Boston Micro Fabrication (BMF) lanza la resina HT300 de alta temperatura para microimpresión" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[7]</a><a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>En su ficha oficial, BMF declara HDT sobre <strong>300 °C</strong> (<code>ISO 75</code> a <code>0,45 MPa</code>), módulo elástico de <strong>4.970 MPa</strong>, tracción de <strong>69 MPa</strong> y elongación de <strong>3,3 %</strong> (<code>ASTM D638</code>), flexión de <code>120 MPa</code> (<code>ASTM D790</code>) y dureza <strong>95 Shore D</strong> (<code>ASTM D2240</code>).<a href="https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/" target="_blank" rel="noopener noreferrer" title="[7] TCT Magazine · Boston Micro Fabrication (BMF) lanza la resina HT300 de alta temperatura para microimpresión" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[7]</a><a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> cifras del fabricante sin ensayo externo; la HDT se mide a <code>0,45 MPa</code>, exige curado UV más térmico y el <code>3,3 %</code> marca alta rigidez.<a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #1E4E8C;background-color:#EEF3FA;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué vigilar:</strong> ensayos externos tras reflujo sin plomo y HDT a <code>1,82 MPa</code>.<a href="https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/" target="_blank" rel="noopener noreferrer" title="[7] TCT Magazine · Boston Micro Fabrication (BMF) lanza la resina HT300 de alta temperatura para microimpresión" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[7]</a><a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" title="[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[8]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuentes:</strong>
+                      
+                      <a href="https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[7] TCT Magazine · Boston Micro Fabrication (BMF) lanza la resina HT300 de alta temperatura para microimpresión</a> · 
+                      
+                      <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-7" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#9C3468;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">7</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#9C3468;">España y Latinoamérica</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      7. EURECAT y UPC (España): fatiga rápida con 6 % de margen
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      8 de diciembre · España y Latinoamérica · Prototipo de laboratorio.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #9C3468;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">~6 %</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">desviación máxima observada del método de rigidez al estimar el límite de fatiga frente a ensayos convencionales <a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #9C3468;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">1,49 pp</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">error máximo al predecir la desviación experimental en dos materiales de validación desde la microdureza Vickers inicial <a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>EURECAT, Universitat Politècnica de Catalunya (UPC) y RMIT Europe —con Luleå y RMIT— validan en <em>JMEP</em> el método de rigidez por carga escalonada en <code>AlSi10Mg</code>, <code>316L</code>, <code>17-4PH</code> y maraging <code>C300</code> (LPBF, EBM y <em>binder jetting</em>).<a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>Predijo el límite de fatiga con una desviación máxima observada de ~<strong>6 %</strong> frente a amplitud constante. La microdureza Vickers inicial definió una ventana predictiva validada con error máximo de <strong>1,49 puntos porcentuales</strong> en dos materiales adicionales; en <code>316L</code>, el alivio de tensiones redujo la tensión de fractura y aceleró grietas con poco cambio en límite de fatiga.<a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> validado en laboratorio; no sustituye cualificación crítica sin calibrar lote y acabado.<a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #16624E;background-color:#EAF3F0;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué puedes hacer:</strong> medir microdureza Vickers previa para decidir cuándo usar ensayo escalonado como cribado.<a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" title="[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[9]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuente:</strong>
+                      
+                      <a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" id="historia-8" style="border-top:1px solid #DEDAD0;padding-top:22px;margin-top:22px;">
+                <tr>
+                  <td>
+                    <div style="margin-bottom:6px;">
+                      <span style="display:inline-block;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background-color:#9C3468;color:#FFFFFF;font-size:11px;font-weight:700;margin-right:6px;">8</span>
+                      <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.07em;color:#9C3468;">España y Latinoamérica</span>
+                      
+                    </div>
+
+                    <h2 class="h2-story" style="margin:0 0 8px 0;font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:22px;line-height:1.26;font-weight:700;color:#202725;">
+                      8. U. de Antioquia y U. de Pamplona (Colombia): rodetes en PLA frente a fique
+                    </h2>
+
+                    
+                    <p style="margin:0 0 12px 0;font-size:13.5px;color:#5A6561;font-weight:600;">
+                      4 de diciembre · España y Latinoamérica · Prototipo de laboratorio.
+                    </p>
+                    
+
+                    
+                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 14px 0;">
+                      <tr>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #9C3468;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">82,42 % @ 71,8 RPM</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">eficiencia máxima alcanzada por el rodete impreso en PLA con orientación convencional de álabes <a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #9C3468;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">80,76 % @ 84,2 RPM</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">eficiencia del rodete en PLA con curvatura invertida de álabes <a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #9C3468;border-radius:6px;padding:8px 12px;padding-right:14px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">74,38 % @ 68,0 RPM</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">eficiencia máxima del rodete de compuesto de fibra natural de fique por infusión al vacío <a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></div>
+                        </td>
+                        <td width="10"></td>
+                        
+                        <td style="background-color:#FAF9F5;border:1px solid #DEDAD0;border-left:3px solid #9C3468;border-radius:6px;padding:8px 12px;">
+                          <div style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:18px;font-weight:700;color:#202725;line-height:1.15;">+17,3 % RPM</div>
+                          <div style="font-size:12px;color:#5A6561;margin-top:3px;">aumento de velocidad de giro en el pico de eficiencia al invertir la curvatura de los álabes en PLA (con −1,66 puntos de eficiencia) <a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></div>
+                        </td>
+                        
+                        
+                      </tr>
+                    </table>
+                    
+
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>La Universidad de Antioquia y la Universidad de Pamplona (Colombia) comparan en <em>Technologies</em> tres rodetes para turbina de vórtice gravitacional: uno en fibra de fique por infusión y dos en PLA.<a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="font-size:16px;line-height:1.62;color:#202725;">
+                          <p>El PLA convencional logró <strong>82,42 %</strong> de eficiencia a <code>71,8 RPM</code>, frente a <strong>74,38 %</strong> a <code>68,0 RPM</code> en fique. Invertir los álabes en PLA dio <strong>80,76 %</strong> a <code>84,2 RPM</code>, subiendo el giro ~<strong>17,3 %</strong> con <code>1,66</code> puntos menos de eficiencia.<a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #9A5B13;background-color:#FDF6EC;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>El límite importa:</strong> los autores advierten que la ventaja refleja acabado, tolerancias y montaje del prototipo, no solo el material; falta evaluar durabilidad en agua real.<a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></p>
+                        </div>
+                      
+                    
+                      
+                        <div style="margin:14px 0;padding:12px 15px;border-left:4px solid #16624E;background-color:#EAF3F0;border-radius:0 6px 6px 0;font-size:15px;line-height:1.55;color:#202725;">
+                          <p><strong>Qué puedes hacer:</strong> iterar geometría de álabes en PLA antes de fabricar el rodete definitivo.<a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" title="[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)" style="font-family:'JetBrains Mono',Menlo,Consolas,monospace;font-size:11px;font-weight:700;color:#16624E;text-decoration:none;vertical-align:super;">[10]</a></p>
+                        </div>
+                      
+                    
+
+                    <!-- ENLACE A LA FUENTE -->
+                    <div style="margin-top:10px;padding-top:8px;border-top:1px dashed #DEDAD0;font-size:13px;color:#5A6561;">
+                      <strong style="text-transform:uppercase;font-size:11px;letter-spacing:0.05em;">Fuente:</strong>
+                      
+                      <a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;margin-left:4px;">[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)</a>
+                      
+                    </div>
+                  </td>
+                </tr>
+              </table>
+              
+
+              <!-- CIERRE EDITORIAL -->
+              
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px;padding-top:20px;border-top:2px solid #202725;">
+                <tr>
+                  <td>
+                    
+                    <div style="font-size:15.5px;line-height:1.6;color:#202725;">
+                      <h3>Qué deja esta selección</h3>
+                    </div>
+                    
+                    <div style="font-size:15.5px;line-height:1.6;color:#202725;">
+                      <p>La semana une higiene digital urgente —parches en PrusaSlicer, Cura y OctoPrint— con límites medidos en materiales, ensayos rápidos de fatiga y la salida de Nano Dimension del <em>binder jetting</em> metálico.</p>
+                    </div>
+                    
+                  </td>
+                </tr>
+              </table>
+              
+
+              <!-- LISTADO DE FUENTES -->
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:20px;padding-top:16px;border-top:1px solid #DEDAD0;">
+                <tr>
+                  <td>
+                    <div style="font-family:'Chakra Petch',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-size:14px;font-weight:700;color:#202725;margin-bottom:10px;">
+                      Fuentes y lecturas originales (10)
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://github.com/prusa3d/PrusaSlicer/releases/tag/version_2.9.8" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[1] GitHub prusa3d/PrusaSlicer · Lanzamiento estable PrusaSlicer 2.9.8 (seguridad en 3MF, macOS 27 y NVIDIA 621.14+)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Documentación de proyecto o proveedor</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://github.com/Ultimaker/Cura/releases/tag/5.14.1" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[2] GitHub Ultimaker/Cura · Lanzamiento estable UltiMaker Cura 5.14.1 (parche de ejecución de código en .3mf)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Documentación de proyecto o proveedor</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://github.com/OctoPrint/OctoPrint/releases/tag/2.0.3" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[3] GitHub OctoPrint/OctoPrint · Lanzamiento estable OctoPrint 2.0.3 (parches de inyección de G-code y RCE en eventos)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Documentación de proyecto o proveedor</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://doi.org/10.1007/s40964-026-02109-5" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[4] Progress in Additive Manufacturing · Viabilidad de TPU espumable impreso en 3D para alivio de presión (Newcastle y Glasgow Caledonian)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Revista científica</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://doi.org/10.1007/s40964-026-02131-7" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[5] Progress in Additive Manufacturing · Filamentos compuestos de micrografito y PEEK para extrusión de material (Furtwangen y Friburgo)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Revista científica</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://www.tctmagazine.com/markforgeds-binder-jetting-business-declared-bankrupt/" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[6] TCT Magazine · Declaración de quiebra de Markforged Sweden AB (antigua Digital Metal) y postura de Nano Dimension</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Prensa</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://www.tctmagazine.com/bmf-launches-ht300-high-temperature-resin/" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[7] TCT Magazine · Boston Micro Fabrication (BMF) lanza la resina HT300 de alta temperatura para microimpresión</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Prensa</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://6818422.fs1.hubspotusercontent-na1.net/hubfs/6818422/Material%20Datasheets/DATA%20SHEET-HT300-123026.pdf" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[8] Boston Micro Fabrication (BMF) · Ficha técnica oficial del fotopolímero HT 300 (PDF)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Documentación de proyecto o proveedor</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://doi.org/10.1007/s11665-026-15619-8" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[9] Journal of Materials Engineering and Performance · Ensayo rápido de fatiga por carga escalonada en metal aditivo (EURECAT, UPC y RMIT Europe, España)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Revista científica</span>
+                    </div>
+                    
+                    <div style="padding:5px 0;border-bottom:1px solid #EFECE4;font-size:13px;line-height:1.45;">
+                      <a href="https://doi.org/10.3390/technologies14120828" target="_blank" rel="noopener noreferrer" style="color:#16624E;font-weight:600;">[10] Technologies · Comparativa hidrodinámica de rodetes de turbina de vórtice impresos en PLA frente a compuesto de fique (U. de Antioquia y U. de Pamplona, Colombia)</a>
+                      <span style="color:#5A6561;font-size:12px;"> — Revista científica</span>
+                    </div>
+                    
+                  </td>
+                </tr>
+              </table>
+
+            </td>
+          </tr>
+
+          <!-- PIE DE CORREO -->
+          <tr>
+            <td style="background-color:#FAF9F5;border-top:1px solid #DEDAD0;padding:16px 28px;font-size:12px;color:#5A6561;line-height:1.5;">
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                <tr>
+                  <td>
+                    <strong><a href="https://v-datos.github.io/pulso3d/" target="_blank" rel="noopener noreferrer" style="color:#16624E;text-decoration:none;">Pulso 3D · Boletín semanal</a></strong> · Fabricación aditiva
+                    <div style="margin-top:4px;">
+                      <a href="https://v-datos.github.io/pulso3d/ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_v2.html" target="_blank" rel="noopener noreferrer" style="color:#16624E;">Edición web</a> ·
+                      <a href="https://v-datos.github.io/pulso3d/ediciones/edicion-09-2026-12-11/salida/pulso3d_edicion09_expediente.pdf" target="_blank" rel="noopener noreferrer" style="color:#16624E;">PDF imprimible</a> ·
+                      <a href="https://v-datos.github.io/pulso3d/docs/pulso3d_guia_lectura.html" target="_blank" rel="noopener noreferrer" style="color:#16624E;">Guía de lectura</a> ·
+                      <a href="https://v-datos.github.io/pulso3d/#suscripcion" target="_blank" rel="noopener noreferrer" style="color:#16624E;">Suscribirse</a>
+                    </div>
+                    <div style="margin-top:6px;font-size:11.5px;color:#5A6561;">
+                      Buzón automatizado de solo salida: no respondas a este mensaje. Megabyte no recibe ni lee respuestas por correo.
+                    </div>
+                  </td>
+                  <td align="right" valign="top">
+                    4–10 de diciembre de 2026
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
